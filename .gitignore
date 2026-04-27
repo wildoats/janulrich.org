@@ -2,3 +2,4 @@ _site
 .sass-cache
 .jekyll-metadata
 gen_website.sh
+.DS_Store
