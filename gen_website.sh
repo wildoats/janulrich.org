@@ -11,4 +11,4 @@ rmdir _site
 rm feed.xml
 git add --all
 git commit
-git checkout master
+git checkout main
