@@ -1,0 +1,16 @@
+---
+layout: post
+title: "Canada’s Cell Phone Oligopoly"
+date: 2026-12-12
+categories: blog
+---
+
+Quebecor wants to take over Telus in a bid to become the largest mobile phone company in Canada. Unfortunately we do not have very much competition in the cellular space in Canada. There are only two other major cell phone companies: Rogers and Bell, since Rogers already acquired Shaw in 2023. The situation is so bad that each of the brands has a separately-branded sub-brand to make it seem to consumers like the market isn’t as captured as it is. Quebecor has the Freedom Mobile and Fizz, Telus has Koodo, Rogers has Fido, and Bell has Virgin Mobile. From the advertising it seems like there is competition but if you look at who the owners are, you realize that there’s less than a handful of companies.
+
+An argument that I’ve heard supporting Quebecor’s takeover bid, is that it will reduce redundancies within the two companies, and let the business scale. There are surely some positions that would be eliminated saving the company money, but that cashflow would not be passed onto consumers. There just isn’t any competitive pressure to lower the prices for consumers. The costs of these large companies will be borne by Canadian consumers.
+
+The best concrete example of this is when you look at the newest features of the high-end market: Apple products. Apple’s watch supports a standalone cellular plan that doesn’t need to be paired with an iPhone. Apple calls this Apple Watch For Your Kids, and as the name indicates it’s a great mobility device for kids, but it is also an awesome for the elderly. The catch is that the watch does not having a camera, and there is a bespoke process to activate the eSIM that carriers have to support. This makes it the perfect example of how much competition there is between carriers. None of the sub-carriers have standalone Apple watch plans - the only ones that do are Telus, Rogers, and Bell, and all of them for $15/month. On top of that, they make you switch all your families lines to these premium brands - you can’t just open a standalone plan by itself. Quebecor’s Freedom Mobile advertises an Apple watch plan for $10/month, but activation only works with a QR-code, restricting it to the iPhone paired-version of the Apple watch setup, not Apple Watch For Your Kids. If Quebecor were to acquire Telus, there would be no incentive for them to implement the Apple bespoke activation flow, and they would just redirect their customers to the Telus brand, and have them sign up for $15/month, just like the two other major brands.
+
+This is perfect example of how captured the Canadian mobile market is right now, and how it would get worse with another major acquisition of Quebecor. Because as it stands currently, Freedom Mobile does have the incentive to implement that bespoke Apple activation flow, and lure customer’s away from their competitors with the $10/month plan.
+
+In an effort to try to bring more competition to Canada, I reached out to [betterroaming.com](https://www.betterroaming.com/watches/apple-watch-family/) who offer an Apple Watch plan, to see whether they would bring it here. They currently offer it in Australia, France, Germany, Poland, Spain, UK, USA, and Netherlands, but not yet Canada. If we all reach out, maybe they can bring some competition to Canada.

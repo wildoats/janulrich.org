@@ -125,6 +125,32 @@ p {
 
 
 
+/* Blog
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+.post-list-item {
+  margin-bottom: 5rem; }
+
+.post-list-item h5 {
+  margin-bottom: .5rem; }
+
+.post-meta {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #77706f; }
+
+.site-home {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-top: 2rem;
+  color: #77706f;
+  border-bottom: 0; }
+
+.site-home:hover {
+  color: #000;
+  border-bottom: 0; }
+
+
 /* Links
 –––––––––––––––––––––––––––––––––––––––––––––––––– */
 a {
